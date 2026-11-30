@@ -1,1 +1,1 @@
-![s-k-y.e's GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=doubledashdot&theme=github_dark&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=issues&v=4)
+![s-k-y.e's GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=doubledashdot&theme=github_dark&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=issues&hide_border=true&v=1)
